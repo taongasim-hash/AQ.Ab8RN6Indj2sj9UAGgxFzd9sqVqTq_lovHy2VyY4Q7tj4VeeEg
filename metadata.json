@@ -1,0 +1,6 @@
+{
+  "name": "DropCart",
+  "description": "An AliExpress-style dropshipping storefront featuring category browsing, deal badges, a highly detailed product viewer, and an integrated checkout simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
